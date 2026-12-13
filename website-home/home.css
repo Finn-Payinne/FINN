@@ -3,17 +3,29 @@ body {
      padding: 50px;
      color: #1d1184;
     font-family: monospace;
+    align-content: center;
   
 }
-title {
-    align-items: center;
-}
+
 #extra {
     background-color: rgb(255, 203, 243);
     padding: 20px;
     gap: 5px;
     position: relative;
     }
+
+    #extra:hover {
+         transform: scale(1.1);
+    }
+
+    ol:hover, #bands:hover, #introduction:hover, h2:hover, h1:hover, .check-out:hover, p:hover, #blinkies:hover {
+         transform: scale(1.05);
+    }
+
+    img:hover {
+         transform: scale(1.2);
+    }
+   
 #blinkies {
     position:static;
     display: flex;
@@ -39,7 +51,13 @@ a img {
     border:#c40798 solid 5px;
     
     
+    
 }
+#drummerboy:hover {
+transition: linear 100ms;
+    transform:rotate(-4deg);
+}
+
 img {
     
     display: flex;
@@ -106,6 +124,10 @@ ol {
     border-style: groove;
 }
 
+#marg:hover {
+     transform: scale(1.1);
+}
+
 #missmarg {
     background-image: url(images-home/glitterback.jpg);
     border-radius:8px;
@@ -130,6 +152,10 @@ border-radius: 100%;
 max-width: 140px;
 border:#ff8ff0 solid 4px;
 border-style: groove;
+}
+
+#finnst:hover {
+    transform: scale(1.1);
 }
 
 .pokemon{
@@ -158,12 +184,21 @@ display: flex;
 #tox{
 min-width: 350px;
 }
+
+#tox:hover {
+transform: scale(1.2)
+}
+
 #shout{
     max-width: 120px;
 }
 #froakie, #jolteon{
     max-width: 100px;
 
+}
+
+#froakie:hover, #jolteon:hover {
+     transform: scale(1.5);
 }
 
 
