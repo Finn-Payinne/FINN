@@ -12,12 +12,13 @@ body {
     position: relative;
     }
 #blinkies {
-    position: fixed;
+    position:static;
     display: flex;
     flex-direction: row;
     top: 10px;
     gap: 5px;
     height: 30px;
+    width: 1400px ;
    z-index: 999;
    background-color: rgb(196, 7, 152);
    padding-top: 10px;
