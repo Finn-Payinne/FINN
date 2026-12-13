@@ -84,6 +84,7 @@ ol {
                 background-size: cover;
               background-position: center bottom;
               background-attachment: fixed;
+              min-width: 1000px;
             
 }
 
