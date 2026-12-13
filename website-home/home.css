@@ -7,6 +7,10 @@ body {
   
 }
 
+h1 {
+    text-align: center;
+}
+
 #extra {
     background-color: rgb(255, 203, 243);
     padding: 20px;
