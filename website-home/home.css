@@ -18,7 +18,7 @@ body {
          transform: scale(1.1);
     }
 
-    ol:hover, #bands:hover, #introduction:hover, h2:hover, h1:hover, .check-out:hover, p:hover, #blinkies:hover {
+    ol:hover, #bands:hover, #introduction:hover, h2:hover, h1:hover, .check-out:hover, p:hover, #blinkies:hover, li:hover {
          transform: scale(1.05);
     }
 
@@ -93,6 +93,23 @@ ol {
 #highlight {
     background-color: rgb(255, 255, 0, 0.5);
     
+}
+
+#bandz {
+background-image: url(images-home/green-background.gif);
+}
+
+#bandz-text {
+    background: rgb(0, 255, 0, 0.7);
+    padding-left: 30px;
+    padding-bottom:10px ;
+    padding-top: 10px;
+    font-family:cursive;
+}
+
+#bandlist {
+    background-color: rgb(8, 255, 65) ;
+
 }
 
 #page {
