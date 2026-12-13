@@ -1,0 +1,72 @@
+body {
+    background: #000000;
+     padding: 50px;
+     color: #ffffff;
+    font-family: monospace;
+    align-content: center;
+}
+
+
+
+#band-page {
+    max-width: 900px;
+    margin: 0 auto 0 auto;
+    background: rgb(255, 255, 255);
+    padding:30px;
+    background-image:  url(band-images/star-background.gif);
+                background-repeat:no-repeat;
+                background-size: cover;
+              background-position: center bottom;
+              background-attachment: fixed;
+              min-width: 900px;
+              border: red solid;
+
+}
+
+#introduction {
+    background: red;
+    padding: 15px;
+}
+
+h1 {
+    border: 2px solid rgb(255, 255, 255);
+    max-width: 200px;
+    text-align: center;
+    
+}
+
+#members{
+background-color: rgb(100, 0, 0, 0.5);
+padding: 3px;
+}
+#description {
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 5px;
+    background-color:#000000
+}
+
+#content {
+    display:flex;
+    padding: 30px;
+    gap: 30px;
+    
+}
+
+#songs {
+    background:#ffffff;
+    color: black;
+    padding: 10px;
+    border:rgb(255, 132, 132) solid 5px;
+    border-radius: 5px;
+    max-width: 50% ;
+    
+}
+
+#timeline {
+    background: black;
+    padding: 10px;
+    border: rgb(149, 12, 12) solid 5px;
+    border-radius: 5px;
+    
+}
