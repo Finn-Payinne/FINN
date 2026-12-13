@@ -1,0 +1,224 @@
+body {
+    background: #1f9eed;
+     padding: 50px;
+     color: #1d1184;
+    font-family: monospace;
+  
+}
+#extra {
+    background-color: rgb(255, 203, 243);
+    padding: 20px;
+    gap: 5px;
+    position: relative;
+    }
+#blinkies {
+    position: fixed;
+    display: flex;
+    flex-direction: row;
+    top: 10px;
+    gap: 5px;
+    height: 30px;
+   z-index: 999;
+   background-color: rgb(196, 7, 152);
+   padding-top: 10px;
+   padding-bottom: 10px;
+   padding-left: 5px;
+   padding-right: 5px;
+   border-radius: 5px;
+   
+}
+
+a img {
+    width: 230px;
+}
+#drummerboy {
+    border:#c40798 solid 5px;
+    
+    
+}
+img {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+p,
+h1 {
+    border: 2px solid rgb(3, 3, 128);
+    border-radius: 5px;
+    padding: 5px;
+    background-color:#8ac9f0
+}
+
+h2 {
+background-color: rgb(143, 247, 143);
+border: rgb(1, 197, 1),solid;
+border-radius: 5px;
+width: 40vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+ol {
+    border-radius: 5px;
+    padding: 30px;
+    background-color:#8ac9f0;
+    border: blue, solid;
+}
+#highlight {
+    background-color: rgb(255, 255, 0, 0.5);
+    
+}
+
+#page {
+    max-width: 900px;
+    margin: 0 auto 0 auto;
+    background: rgb(253, 218, 245);
+    padding:30px;
+    background-image:  url(images-home/pinkglitterstar.gif);
+                background-repeat:no-repeat;
+                background-size: cover;
+              background-position: center bottom;
+              background-attachment: fixed;
+            
+}
+
+.check-out {
+    background: #ff8ff0;
+    padding: 20px;
+    border-left: 6px solid #c40798;
+    flex: 2;
+    max-width: 350px;
+}
+
+#marg {
+    max-width: 150px;
+    border:#ff8ff0 solid 4px;
+    border-radius: 100%;
+    border-style: groove;
+}
+
+#missmarg {
+    background-image: url(images-home/glitterback.jpg);
+    border-radius:8px;
+    padding: 10px;
+}
+
+.bottom-half {
+    display: flex;
+    gap: 50px;
+    
+}
+#margtext {
+    max-width: 150px;
+}
+
+#finstatext {
+    max-width: 150px;
+}
+
+#finnst {
+border-radius: 100%;
+max-width: 140px;
+border:#ff8ff0 solid 4px;
+border-style: groove;
+}
+
+.pokemon{
+    
+    display: flex;
+    gap: 20px;
+    background-color: #ff8ff0;
+    padding: 20px;
+    border: 6px solid #c40798;
+    flex: 2;
+   border-radius: 5px;
+   background-image: url(images-home/pokeball-back.png);
+              
+}
+
+
+
+#toxintro {
+width: 50vh;
+display: flex;
+}
+
+#toxtextdeets{
+    max-width: 300px;
+}
+#tox{
+min-width: 350px;
+}
+#shout{
+    max-width: 120px;
+}
+#froakie, #jolteon{
+    max-width: 100px;
+
+}
+
+
+#top-section {
+display: flex;
+gap: 30px;
+align-items: flex-start;
+margin: 0 0 25px 0;
+}
+#introduction {
+    background: #ff8ff0;
+    padding: 20px;
+    border-left: 6px solid #c40798;
+    flex: 2;
+}
+#introduction h2 {
+    font-style: italic;
+    margin-top: 0;
+    line-height: 1.5;
+}
+#introduction p {
+    font-size: 120%;
+    line-height: 1.5;
+}
+#profile {
+    text-align: center;
+    flex: 1;
+}
+#profile img {
+    width: 220px;
+    border-radius: 12px;
+}
+#profile p {
+    font-size: 90%;
+}
+#navigation {
+    background: #fff7e8;
+    padding: 20px;
+    border-radius: 12px;
+}
+#navigation h2 {
+    margin-top: 0;
+}
+#navigation li {
+    margin-bottom: 8px;
+}
+#navigation a {
+    color: #1d1184;
+    font-weight: bold; 
+}
+
+
+body {
+                background-image: url(excersizes/images/images/bubbles.gif);
+                background-repeat:no-repeat;
+                background-size: cover;
+              background-position: center bottom;
+              min-height: 100vh;
+              min-width: 100%;
+              background-attachment: fixed;
+            
+
+            }
