@@ -5,6 +5,9 @@ body {
     font-family: monospace;
   
 }
+title {
+    align-items: center;
+}
 #extra {
     background-color: rgb(255, 203, 243);
     padding: 20px;
