@@ -31,8 +31,24 @@ body {
 h1 {
     border: 2px solid rgb(255, 255, 255);
     max-width: 200px;
-    text-align: center;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    place-items: center;
+
     
+}
+
+h3 {
+    font-family:;
+    font-size:x-large;
+    border: white, solid, 2px;
+    padding: 2px;
+    width:fit-content;
+}
+
+h4 {
+    font-size: large;
 }
 
 #members{
@@ -60,6 +76,10 @@ padding: 3px;
     border:rgb(255, 132, 132) solid 5px;
     border-radius: 5px;
     max-width: 50% ;
+    min-width: 200px;
+    max-height: 250px; /* never shrinks smaller than this */
+  height: auto;      /* expands to fit all items */
+  overflow-y: auto;
     
 }
 
@@ -68,5 +88,33 @@ padding: 3px;
     padding: 10px;
     border: rgb(149, 12, 12) solid 5px;
     border-radius: 5px;
+    max-height: 500px; /* never shrinks smaller than this */
+  height: auto;      /* expands to fit all items */
+  overflow-y: auto;
     
+}
+
+#timeline-vis {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+}
+
+#timeline-vis img {
+    max-height: 250px;
+    width: auto;
+    border:rgb(255, 0, 0) solid 5px;
+    border-radius: 3px;
+}
+
+#divider {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    place-items: center;
+    padding:20px;
+}
+
+#divider img {
+    Width: 400px;
 }
