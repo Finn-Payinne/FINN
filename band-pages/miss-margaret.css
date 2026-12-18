@@ -118,3 +118,9 @@ padding: 3px;
 #divider img {
     Width: 400px;
 }
+
+
+#vidclip {
+    min-height: 300px;
+    width: auto;
+}
